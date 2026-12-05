@@ -11,26 +11,28 @@ List ***all features*** of your application.<br>
 1. Register, Log In and Log out
 2. Get All Events
 3. Get Events by Name
-4. Sort Events by date
 5. Book Tickets
 6. Seat Selections
 7. Make Payment (Email Notification will be sent)
-9. View Payment History
+8. View Payment History
 10. Create Events
+11. Modify Event Details
 
 ## External APIs[^1] that you would like to use
-Describe which external APIs that you would like to use and how you would use them.<br>
-TicketMaster Discovery API
-I am planning to use it to store display a list of upcoming events in Singapore
+4-day Weather Forecast
+This API will retrieve Singapore's weather forecast for the next 4 days. It is Real-time data from the National Environment Agency (NEA) Meteorological Service Singapore (MSS).
+I am planning to use it so that an alert will be shown to the organizer when outdoor events will be experiencing a bad weather. Necessary actions like changing venue to indoor can be performed 
 
 ## External APIs[^2] that you would like to use
 CurrencyX Exchange Rates API
-I am planning to use it to convert the price of the Tickets according to the region/country in the users database
+This is a light weight REST API that provides currency exchange rate, historical data, currency conversions, and exchange rate analytics through a clean JSON interface.
+I am planning to use it to convert the price of the Tickets according to the region/country of the user
 <br> 
 ## External node modules[^1] that you would like to use
 Describe which node modules that you would like to use and how you would use them.<br>
 NodeMailer
-I am planning to use NodeMailer for sending emails to user
+This node module is a email sending library for node.js
+I would like to use NodeMailer for sending emails to user
 
 ## External node modules[^2] that you would like to use
 Multer
@@ -39,6 +41,7 @@ I am planning to use multer to handle file upload for Organizers to upload poste
 ## References
 Put all the relevant reference links that you have used for your project.<br>
 CurrencyX Exchange Rates API: [https://frankfurter.dev/](https://rapidapi.com/Ankurkonan/api/currencyx-exchange-rates-api)
+4-day Weather Forecast: https://data.gov.sg/datasets?formats=API&sort=relevancy&resultId=d_f131f6e343bf8168e4057a04c4326a0a
 <br>
 <br>
 :warning: This repository includes gitignore file which will not commit certain files or folders (especially node_modules folder) for a node.js project into the repository.  
