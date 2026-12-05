@@ -1,18 +1,40 @@
 # WAD Project
-Name:  <br>
-Module Group: <br>
+Name: Alarick Ong Tze Hou <br>
+Module Group: L2<br>
 <br> 
 ## Project Title
 Please give a meaningful name for your application. <br>
+LiveConcertTicketing
 <br> 
 ## Key Features
 List ***all features*** of your application.<br>
-<br> 
+1. Register, Log In and Log out
+2. Get All Events
+3. Get Events by Name
+4. Sort Events by date
+5. Book Tickets
+6. Seat Selections
+7. Make Payment (Email Notification will be sent)
+9. View Payment History
+10. Create Events
+
 ## External APIs[^1] that you would like to use
 Describe which external APIs that you would like to use and how you would use them.<br>
+TicketMaster Discovery API
+I am planning to use it to store display a list of upcoming events in Singapore
+
+## External APIs[^2] that you would like to use
+Frankfurter API
+I am planning to use it to convert the price of the Tickets according to the region/country in the users database
 <br> 
 ## External node modules[^1] that you would like to use
 Describe which node modules that you would like to use and how you would use them.<br>
+NodeMailer
+I am planning to use NodeMailer for sending emails to user
+
+## External node modules[^2] that you would like to use
+Multer
+I am planning to use multer to handle file upload for Organizers to upload poster for creating concert events
 <br>
 ## References
 Put all the relevant reference links that you have used for your project.<br>
