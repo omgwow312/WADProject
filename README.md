@@ -24,7 +24,7 @@ TicketMaster Discovery API
 I am planning to use it to store display a list of upcoming events in Singapore
 
 ## External APIs[^2] that you would like to use
-Frankfurter API
+CurrencyX Exchange Rates API
 I am planning to use it to convert the price of the Tickets according to the region/country in the users database
 <br> 
 ## External node modules[^1] that you would like to use
@@ -38,6 +38,7 @@ I am planning to use multer to handle file upload for Organizers to upload poste
 <br>
 ## References
 Put all the relevant reference links that you have used for your project.<br>
+CurrencyX Exchange Rates API: [https://frankfurter.dev/](https://rapidapi.com/Ankurkonan/api/currencyx-exchange-rates-api)
 <br>
 <br>
 :warning: This repository includes gitignore file which will not commit certain files or folders (especially node_modules folder) for a node.js project into the repository.  
