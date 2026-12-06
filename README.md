@@ -17,6 +17,7 @@ List ***all features*** of your application.<br>
 8. View Payment History
 10. Create Events
 11. Modify Event Details
+12. Dynamic Price according to remaining ticket amount
 
 ## External APIs[^1] that you would like to use
 4-day Weather Forecast
@@ -41,7 +42,10 @@ I am planning to use multer to handle file upload for Organizers to upload poste
 ## References
 Put all the relevant reference links that you have used for your project.<br>
 CurrencyX Exchange Rates API: [https://frankfurter.dev/](https://rapidapi.com/Ankurkonan/api/currencyx-exchange-rates-api)
+
 4-day Weather Forecast: https://data.gov.sg/datasets?formats=API&sort=relevancy&resultId=d_f131f6e343bf8168e4057a04c4326a0a
+
+Convert String ot ObjectId: https://stackoverflow.com/questions/6578178/node-js-mongoose-js-string-to-objectid-function
 <br>
 <br>
 :warning: This repository includes gitignore file which will not commit certain files or folders (especially node_modules folder) for a node.js project into the repository.  
