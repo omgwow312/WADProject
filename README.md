@@ -9,16 +9,16 @@ King of Ticketing
 List ***all features*** of your application.<br>
 | Function Number | Function Name | 
 | -------- | -------- | 
-| 1  |[Register, Log In and Log out](#1-register-log-in-and-log-out) | 
-| 2.  |Get All Concerts | 
-| 3.  |Get Concerts by Namet | 
-| 4.  |Book Tickets  | 
-| 5.  |Seat Selections | 
-| 6.  |Make Payment | 
-| 7.  |View Payment History | 
-| 8.  |Create Concert | 
-| 9.  |Modify Concert Details | 
-| 10.  |Dynamic Price according to remaining ticket amount | 
+| 1.  | [Register, Log In and Log Out](#1-register-log-in-and-log-out) |
+| 2.  | [Get All Concerts](#2-get-all-concerts) |
+| 3.  | [Get Concerts by Name](#3-get-concerts-by-name) |
+| 4.  | [Book Tickets](#4-book-tickets) |
+| 5.  | [Seat Selections](#5-seat-selections) |
+| 6.  | [Make Payment](#6-make-payment) |
+| 7.  | [View Payment History](#7-view-payment-history) |
+| 8.  | [Create Concert](#8-create-concert) |
+| 9.  | [Modify Concert Details](#9-modify-concert-details) |
+| 10. | [Dynamic Pricing According to Remaining Ticket Amount](#10-dynamic-pricing-according-to-remaining-ticket-amount) |
 
 ### 1. Register, Log In and Log Out
 User will be able to create an account by providing **username, password, email, country** and **Account Type**
@@ -40,14 +40,14 @@ User will be able to search for concerts by name.
 User will be able to book tickets for a specific concert.
 Initial status for booking is "incomplete"
 
-### 5. Seat Selection
+### 5. Seat Selections
 >  Log in is required as token is needed.
 
 User will be able to select seats for each booking.
 A seat field will then be added to the booking's document.
 The Status will then be updated to "Seat Selected"
 
-### 6. Payment confirm
+### 6. make payment
 >  Log in is required as token is needed.
 
 This function will checkout all the Bookings that status is "Seat Selected"
@@ -65,13 +65,13 @@ user will be able to view their payment history, including the user's username
 
 Organizers will be able to create a new concert by providing relevant informations such as Concertname, Concert Description, Date, Time, Venue, Number of Tickets and Prices for each ticket.
 
-### 9. Update Concert Details
+### 9. Modify Concert Details
 >  Log in is required as token is needed.
 >  Only the owner of the Concert (The one who created it) will have the permission to modify details. If not an error message will be displayed
 
 Organizers who created the concert will be able to update the Concert details 
 
-### 10. Dynamic Price according to remaining tickets
+### 10. Dynamic Pricing According to Remaining Ticket Amount
 >  Uses Node-cron module to set so that it runs once every minute
 >  It will check for the remaining tickets of each concert and give promotion based on the amount of tickets left
 
