@@ -3,21 +3,82 @@ Name: Alarick Ong Tze Hou <br>
 Module Group: L2<br>
 <br> 
 ## Project Title
-Please give a meaningful name for your application. <br>
-LiveConcertTicketing
+King of Ticketing
 <br> 
 ## Key Features
 List ***all features*** of your application.<br>
-1. Register, Log In and Log out
-2. Get All Events
-3. Get Events by Name
-5. Book Tickets
-6. Seat Selections
-7. Make Payment (Email Notification will be sent)
-8. View Payment History
-10. Create Events
-11. Modify Event Details
-12. Dynamic Price according to remaining ticket amount
+| Function Number | Function Name | 
+| -------- | -------- | 
+| 1  |[Register, Log In and Log out](#1-register-log-in-and-log-out) | 
+| 2.  |Get All Concerts | 
+| 3.  |Get Concerts by Namet | 
+| 4.  |Book Tickets  | 
+| 5.  |Seat Selections | 
+| 6.  |Make Payment | 
+| 7.  |View Payment History | 
+| 8.  |Create Concert | 
+| 9.  |Modify Concert Details | 
+| 10.  |Dynamic Price according to remaining ticket amount | 
+
+### 1. Register, Log In and Log Out
+User will be able to create an account by providing **username, password, email, country** and **Account Type**
+> Account Type includes User and Organizer, only Organizer will be able to create Concerts
+
+Users will be able to log in with username and password, a unique hashed token will be generated. Token will be requried for actions like booking tickets.
+Users will also be able to log out with the unique token, the token will then be removed.
+
+### 2. Get All Concerts
+User will be able to retrieve an array of Concerts Object for all concerts. as For the Organizer field, only username of the organizer will be displayed
+
+### 3. Get Concerts by Name
+User will be able to search for concerts by name.
+> The searching process is not case sensitive by using RegExp()
+
+### 4. Book Tickets
+>  Log in is required as token is needed.
+
+User will be able to book tickets for a specific concert.
+Initial status for booking is "incomplete"
+
+### 5. Seat Selection
+>  Log in is required as token is needed.
+
+User will be able to select seats for each booking.
+A seat field will then be added to the booking's document.
+The Status will then be updated to "Seat Selected"
+
+### 6. Payment confirm
+>  Log in is required as token is needed.
+
+This function will checkout all the Bookings that status is "Seat Selected"
+An email will be sent to the email account registered using nodemailer
+Total Price will be calculated.
+a document will be inserted into PaymentHistory Collection with an array consist of the bookings that are confirmed
+
+### 7. View Payment History
+>  Log in is required as token is needed.
+user will be able to view their payment history, including the user's username
+
+### 8. Create Concert
+>  Log in is required as token is needed.
+>  Only organizer account will be able to create concert.
+
+Organizers will be able to create a new concert by providing relevant informations such as Concertname, Concert Description, Date, Time, Venue, Number of Tickets and Prices for each ticket.
+
+### 9. Update Concert Details
+>  Log in is required as token is needed.
+>  Only the owner of the Concert (The one who created it) will have the permission to modify details. If not an error message will be displayed
+
+Organizers who created the concert will be able to update the Concert details 
+
+### 10. Dynamic Price according to remaining tickets
+>  Uses Node-cron module to set so that it runs once every minute
+>  It will check for the remaining tickets of each concert and give promotion based on the amount of tickets left
+
+This function is set to run every minutes, it will check the number of remaining tickets. 
+If Ticket amount > 15, it will be original price.
+If Ticket amount > 5 but <= 15, it will have 10% discount.
+If Ticket amount >= 5, it will have 20% discount
 
 ## External APIs[^1] that you would like to use
 4-day Weather Forecast
@@ -30,10 +91,9 @@ This is a light weight REST API that provides currency exchange rate, historical
 I am planning to use it to convert the price of the Tickets according to the region/country of the user
 <br> 
 ## External node modules[^1] that you would like to use
-Describe which node modules that you would like to use and how you would use them.<br>
 NodeMailer
 This node module is a email sending library for node.js
-I would like to use NodeMailer for sending emails to user
+I would like to use NodeMailer for sending emails to user after payment is confirmed
 
 ## External node modules[^2] that you would like to use
 Node-Cron
