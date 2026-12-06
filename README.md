@@ -77,7 +77,9 @@ Organizers who created the concert will be able to update the Concert details
 
 This function is set to run every minutes, it will check the number of remaining tickets. 
 If Ticket amount > 15, it will be original price.
+
 If Ticket amount > 5 but <= 15, it will have 10% discount.
+
 If Ticket amount >= 5, it will have 20% discount
 
 ## External APIs[^1] that you would like to use
