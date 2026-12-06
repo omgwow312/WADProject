@@ -36,8 +36,9 @@ This node module is a email sending library for node.js
 I would like to use NodeMailer for sending emails to user
 
 ## External node modules[^2] that you would like to use
-Multer
-I am planning to use multer to handle file upload for Organizers to upload poster for creating concert events
+Node-Cron
+This node module allows tasks to be runned automatically.
+I am planning to use it to check the amount of tickets left and change the price accordingly
 <br>
 ## References
 Put all the relevant reference links that you have used for your project.<br>
