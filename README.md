@@ -18,7 +18,8 @@ List ***all features*** of your application.<br>
 | 7.  | [View Payment History](#7-view-payment-history) |
 | 8.  | [Create Concert](#8-create-concert) |
 | 9.  | [Modify Concert Details](#9-modify-concert-details) |
-| 10. | [Dynamic Pricing According to Remaining Ticket Amount](#10-dynamic-pricing-according-to-remaining-ticket-amount) |
+| 10. | [Cancel Concert](#10-cancel-concert) |
+| 11. | [Dynamic Pricing According to Remaining Ticket Amount](#11-dynamic-pricing-according-to-remaining-ticket-amount) |
 
 ### 1. Register, Log In and Log Out
 User will be able to create an account by providing **username, password, email, country** and **Account Type**
@@ -71,7 +72,13 @@ Organizers will be able to create a new concert by providing relevant informatio
 
 Organizers who created the concert will be able to update the Concert details 
 
-### 10. Dynamic Pricing According to Remaining Ticket Amount
+### 10. Cancel Concert
+>  Log in is required as token is needed.
+>  Only the owner of the Concert (The one who created it) will have the permission to cancel the concert. If not an error message will be displayed
+
+Organizers who created the concert will be able to update the Concert details 
+
+### 11. Dynamic Pricing According to Remaining Ticket Amount
 >  Uses Node-cron module to set so that it runs once every minute
 >  It will check for the remaining tickets of each concert and give promotion based on the amount of tickets left
 
