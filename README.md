@@ -3,7 +3,7 @@ Name: Alarick Ong Tze Hou <br>
 Module Group: L2<br>
 <br> 
 ## Project Title
-King of Ticketing
+LiveTix
 <br> 
 ## Key Features
 List ***all features*** of your application.<br>
