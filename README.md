@@ -70,7 +70,7 @@ Organizers will be able to create a new concert by providing relevant informatio
 >  Log in is required as token is needed.
 >  Only the owner of the Concert (The one who created it) will have the permission to modify details. If not an error message will be displayed
 
-Organizers who created the concert will be able to update the Concert details 
+Organizers who created the concert will be able to cancel the concert
 
 ### 10. Cancel Concert
 >  Log in is required as token is needed.
@@ -111,6 +111,9 @@ I am planning to use it to check the amount of tickets left and change the price
 <br>
 ## References
 Put all the relevant reference links that you have used for your project.<br>
+
+Published API Fern: https://alarick-ong-s-team.docs.buildwithfern.com/
+
 CurrencyX Exchange Rates API: [https://frankfurter.dev/](https://rapidapi.com/Ankurkonan/api/currencyx-exchange-rates-api)
 
 4-day Weather Forecast: https://data.gov.sg/datasets?formats=API&sort=relevancy&resultId=d_f131f6e343bf8168e4057a04c4326a0a
