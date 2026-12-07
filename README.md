@@ -53,11 +53,10 @@ The Status will then be updated to "Seat Selected"
 
 This function will checkout all the Bookings that status is "Seat Selected"
 An email will be sent to the email account registered using nodemailer
-Total Price will be calculated.
+Total Price will be calculated based on the promoted price.
 a document will be inserted into PaymentHistory Collection with an array consist of the bookings that are confirmed
 
 ### 7. View Payment History
->  Log in is required as token is needed.
 user will be able to view their payment history, including the user's username
 
 ### 8. Create Concert
@@ -70,13 +69,13 @@ Organizers will be able to create a new concert by providing relevant informatio
 >  Log in is required as token is needed.
 >  Only the owner of the Concert (The one who created it) will have the permission to modify details. If not an error message will be displayed
 
-Organizers who created the concert will be able to cancel the concert
+Organizers who created the concert will be able to Update the concert details
 
 ### 10. Cancel Concert
 >  Log in is required as token is needed.
 >  Only the owner of the Concert (The one who created it) will have the permission to cancel the concert. If not an error message will be displayed
 
-Organizers who created the concert will be able to update the Concert details 
+Organizers who created the concert will be able to cancel the Concert
 
 ### 11. Dynamic Pricing According to Remaining Ticket Amount
 >  Uses Node-cron module to set so that it runs once every minute
@@ -87,7 +86,7 @@ If Ticket amount > 15, it will be original price.
 
 If Ticket amount > 5 but <= 15, it will have 10% discount.
 
-If Ticket amount >= 5, it will have 20% discount
+If Ticket amount <= 5, it will have 20% discount
 
 ## External APIs[^1] that you would like to use
 4-day Weather Forecast
